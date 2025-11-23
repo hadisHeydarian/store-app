@@ -1,0 +1,27 @@
+.menu{
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 1.5em;    
+    font-size: 1.5em;
+    font-weight: bold;
+    padding: 1.5em;
+    display: flex;
+    gap: 1.2em;
+
+}
+.menu a{
+    text-decoration: none;
+    border-radius: 0.3em;
+    color: white;
+    border-radius: 0.3em;
+    padding: 0.5em;
+}
+.menu a:hover{
+    color: blue;
+    background-color: white;
+    
+}
+.divider{
+    flex: 1 1 auto;
+}

@@ -1,0 +1,19 @@
+:host{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+}
+.login{
+    background-color: azure;
+    padding: 1.3em;
+    border: 1px solid gray;
+    border-radius: 0.3em;
+    box-shadow: 0 0 0.8em 0.2em gray ;
+    div{
+        margin: 0.5em;
+    }
+    lable{
+        display: block;
+    }
+}
