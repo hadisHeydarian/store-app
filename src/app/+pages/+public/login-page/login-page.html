@@ -1,17 +1,22 @@
 <section class="login">
     <div>
-        <label for="نام کاربری"></label>
-        <input id="username" type="text" placeholder="نام کاربری">
+        <label for="نام کاربری">نام کاربری</label>
+        <input [(ngModel)]="username" id="username" type="text" placeholder="نام کاربری">
     </div>
     <div>
-        <label for="کلمه عبور"></label>
+        <label for="کلمه عبور">کلمه عبور</label>
         <input id="password" type="password" placeholder="کلمه عبور">
     </div>
     <div>
-        <label for="remamber"></label>
-        <input id="remamber" type="checkbox" placeholder="مرا به خاطر بسپر">
+        <label for="remamber">من را به خاطر بسپار</label>
+        <input [(ngModel)]="remember" id="remamber" type="checkbox" placeholder="مرا به خاطر بسپر">
     </div>
     <div>
-        <button>ورود</button>
+        <button [disabled]="username=='' || password==''" (click)="check()">ورود</button>
     </div>
+    @if (message!=''){
+        <div class="message">
+            {{message}}
+        </div>
+    }
 </section>

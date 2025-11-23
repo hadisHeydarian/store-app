@@ -5,15 +5,37 @@
     min-height: 60vh;
 }
 .login{
+    width: 230px;
     background-color: azure;
     padding: 1.3em;
     border: 1px solid gray;
     border-radius: 0.3em;
     box-shadow: 0 0 0.8em 0.2em gray ;
     div{
-        margin: 0.5em;
+        margin: 0.5em 0;
+        input[type=text],input[type=password]{
+            width: 100%;
+            box-sizing: border-box;
+            padding: 0.4em;
+        }
+        input:focus{
+           outline: none; 
+        }
     }
-    lable{
+    lable:not(:last-child){
         display: block;
     }
+    buttom{
+        width: 100%;
+        background-color: rgb(104, 104, 224);
+        padding: 0.4em;
+        border: none;
+        border-radius: 0.5em;
+    }
+}
+.message{
+    background-color: rgb(191, 197, 202);
+    color: rgba(238, 194, 18, 0.785);
+    padding: 0.4em;
+    border-radius: 0.3em;
 }
